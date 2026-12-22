@@ -1,0 +1,24 @@
+PAKET WEBSITE RUMOH GEUDONG - LARAVEL 12
+
+PENTING: Cadangkan folder project lama sebelum mengganti file. Paket ini mempertahankan migration dan database project yang ada. Jangan jalankan migrate:fresh.
+
+CARA MEMASANG:
+1. Ekstrak ZIP ini.
+2. Salin folder dan file dari hasil ekstrak ke C:\xampp\htdocs\rumoh-geudong (gabungkan/replace file ketika diminta).
+3. Pastikan MySQL di XAMPP aktif dan file .env lama tetap digunakan.
+4. Buka terminal di C:\xampp\htdocs\rumoh-geudong.
+5. Jalankan: php artisan optimize:clear
+6. Jalankan: php artisan migrate
+7. Jalankan: php artisan db:seed
+8. Jalankan: php artisan storage:link
+9. Jalankan: php artisan serve
+10. Buka http://127.0.0.1:8000
+
+LOGIN ADMIN:
+Email: admin@rumohgeudong.com
+Password: RumohGeudong123!
+
+SEEDER:
+Seeder menambahkan materi awal secara idempotent (updateOrCreate). Seeder tidak menghapus data lama. Materi awal adalah pengantar edukasi; verifikasi laporan/dokumen resmi sebelum mengutip rincian sejarah. Data tokoh dan dokumentasi foto tidak dibuat-buat; tambahkan melalui dashboard setelah identitas, izin, dan sumber foto diperiksa.
+
+Jika akun admin sudah ada, seeder akan memperbarui password admin ke password di atas.

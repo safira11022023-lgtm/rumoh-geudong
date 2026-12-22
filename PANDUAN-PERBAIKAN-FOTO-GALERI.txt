@@ -1,0 +1,16 @@
+PANDUAN UPDATE FOTO DAN GALERI RUMOH GEUDONG
+
+1. Buat backup project dan database lama terlebih dahulu.
+2. Salin file dari ZIP ini ke project rumoh-geudong kamu dan izinkan Replace/Timpa file.
+3. Buka terminal pada folder project, jalankan:
+   php artisan migrate
+   php artisan storage:link
+   php artisan optimize:clear
+4. Login Admin. Form Sejarah, Tokoh, Kronologi, Lokasi, dan Artikel menyediakan unggah foto serta keterangan foto.
+5. Halaman Galeri otomatis menggabungkan foto dari semua fitur dan dokumentasi yang diunggah langsung di menu Galeri.
+
+CATATAN:
+- Migration baru hanya menambah kolom, tidak menghapus data lama.
+- Gunakan php artisan migrate, JANGAN jalankan migrate:fresh.
+- Foto JPG/JPEG, PNG, WEBP maksimal 5 MB.
+- Foto sejarah asli tidak disertakan karena penggunaannya memerlukan izin pemilik dan verifikasi sumber. Unggah foto yang telah mendapat izin dan tuliskan kredit/sumber pada keterangan foto.
